@@ -225,8 +225,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/akonadi-26.08.3.tar.xz",
-                    "sha256": "04e9f73f10ee2fdc4f74a91292ad389f483bd7c4bc7e5f257b75df3a8abb02a3",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/akonadi-26.12.0.tar.xz",
+                    "sha256": "d7b6ad5aa055c73ed97e7932b17b81db9d4aabb95ed735303f3c37948e1812d5",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -247,8 +247,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/akonadi-mime-26.08.3.tar.xz",
-                    "sha256": "983f0984574bfdb3181f015f0358fa204a44df02c4d3abfe0390eff888700c4b",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/akonadi-mime-26.12.0.tar.xz",
+                    "sha256": "c3ef3578ee9a9cd3318f877eda316d2dfdaa2067c81517c5ea743a49c1d0d74a",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -286,8 +286,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://gnupg.org/ftp/gcrypt/gpgme/gpgme-2.2.0.tar.bz2",
-                    "sha256": "7160e80e84dafd00d956c84891c533bb7ab16a6a54fbe1574b2f3acf0496977b",
+                    "url": "https://gnupg.org/ftp/gcrypt/gpgme/gpgme-2.3.1.tar.bz2",
+                    "sha256": "2bf94e0e677e5a8fc31f79dd323f91c5416b36fb851058bc1e8bce39f2642434",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 1239,
@@ -350,8 +350,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/ktextaddons/ktextaddons-2.2.0.tar.xz",
-                    "sha256": "26b78fab82ce76fa19d8d2a47757631d21dcaddb6814442b6dd2853e65cd5a81",
+                    "url": "https://download.kde.org/stable/ktextaddons/ktextaddons-2.3.0.tar.xz",
+                    "sha256": "dba60c5872e6b3197b4e3427ca952e9af7d0717ff6503ac52c2a7562ff62bc34",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 351168,
@@ -371,8 +371,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kpimtextedit-26.08.3.tar.xz",
-                    "sha256": "0f474f93104c42eecdb04794f5539b77ea818a25719338bc81a9cd59fe069fc7",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kpimtextedit-26.12.0.tar.xz",
+                    "sha256": "9d8f87845b54c5006d4542e7f8fdac22f20a8c258e1d558a90160f4400dea2e1",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -392,8 +392,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/libkleo-26.08.3.tar.xz",
-                    "sha256": "cd95679340af60bdbba0139c039dca4b5a334c03180dbaf7ba520e3d514cb7a7",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/libkleo-26.12.0.tar.xz",
+                    "sha256": "4d850c74dfe291a994deaabcbd81d6f77dda3611e414f83d4b20631b1720fea2",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -413,8 +413,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/grantleetheme-26.08.3.tar.xz",
-                    "sha256": "17d50f800a51f87671d8f21fcf4d275401372f918a20edd90ecad30b5572ba4a",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/grantleetheme-26.12.0.tar.xz",
+                    "sha256": "0a704244a8b859cb06f21ac73467d839f3a2cfc8dafc61a849c63bf3101673f7",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -435,8 +435,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/akonadi-contacts-26.08.3.tar.xz",
-                    "sha256": "debe3b4a2d8df00a42f3406d965e2edec8df3451981034984f223725fd0b9963",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/akonadi-contacts-26.12.0.tar.xz",
+                    "sha256": "89cc8d0a2bcf847f7c066ea9c5492fe4ed2c5f77d1e5c387a6e3b69c19454af1",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -456,8 +456,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/libkgapi-26.08.3.tar.xz",
-                    "sha256": "204b05b32d50f269c0a633201d21d66bf6ae93a72ce572a24c6afd38aeffe5c4",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/libkgapi-26.12.0.tar.xz",
+                    "sha256": "2b4e348017a3e4e2f5677ac2d604f5bfaa5a917d7d2aabaf99992ea6f995b817",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -477,8 +477,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/ksmtp-26.08.3.tar.xz",
-                    "sha256": "91b0ea13523c314a628d3dd8d4d22598f3ec1de0daa68ce79ae7324afd26e8d5",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/ksmtp-26.12.0.tar.xz",
+                    "sha256": "d280f1bd135fa31afc0a8c3091b994e0ff8b921681f726841218cbe55605757f",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -498,8 +498,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kmailtransport-26.08.3.tar.xz",
-                    "sha256": "6df7dfed390c016ba0460cabf9b83743b78e458a2a51051cc738edadc5c7a7ce",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kmailtransport-26.12.0.tar.xz",
+                    "sha256": "9922e491da70256170d48bbf36cfea1272593fb1112d993c4698bf048db5ea52",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -519,8 +519,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kidentitymanagement-26.08.3.tar.xz",
-                    "sha256": "1472ce2572d2126c5cdd6f028eb1e974e4bba05eecfce9ea431236caf14b64a5",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kidentitymanagement-26.12.0.tar.xz",
+                    "sha256": "636a946f8f512a14c743e870316bc36c5b7affb854b3d3cfb0489808923997bb",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -556,8 +556,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://oligarchy.co.uk/xapian/2.1.0/xapian-core-2.1.0.tar.xz",
-                    "sha256": "8e1259586d342e3d12b5e1f772e9185a10f2ba16e541566b5c3c239f71b8aacc",
+                    "url": "https://oligarchy.co.uk/xapian/2.2.1/xapian-core-2.2.1.tar.xz",
+                    "sha256": "3e8bc925832ebb89e06dfb7f90af2be9ae08fe7c9e3f82601ddb9170557687f6",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 15919,
@@ -586,8 +586,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kldap-26.08.3.tar.xz",
-                    "sha256": "a3460ece61ab2bb48f6eef24375317c22e897336912bc95ba9fecfb0d21597c2",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kldap-26.12.0.tar.xz",
+                    "sha256": "c85e280c436a1c7b2369ae3c7e55a668c06635acb301c193a7ca4c9046400aec",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -662,8 +662,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/akonadi-search-26.08.3.tar.xz",
-                    "sha256": "18313bdae58e9a39b65da88809ba78260072faf118ce1e3c673966acdbf74101",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/akonadi-search-26.12.0.tar.xz",
+                    "sha256": "7c25601f0240c5b59af4023f7692fb6e4e3931781af63b59610a062d78ab2b35",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -684,8 +684,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kmbox-26.08.3.tar.xz",
-                    "sha256": "b897e2c360b2b2e0d34ab196cef4c9e840920e6001df73538fa05407c4270bad",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kmbox-26.12.0.tar.xz",
+                    "sha256": "662d03e2b2cd4bd4a429adacc9991d36c3b29c7480c6b8fcb82001fec00f7d0e",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -705,8 +705,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/libkdepim-26.08.3.tar.xz",
-                    "sha256": "e68637f6b5224542c3ca8d042fc3eb104969313ee0148119b9f93fa32711f378",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/libkdepim-26.12.0.tar.xz",
+                    "sha256": "f584edfdfe2e535c95d923951060b567e76fae57f8eb1facfdcffb990ec77501",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -726,8 +726,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kimap-26.08.3.tar.xz",
-                    "sha256": "b3c74e3652f0b2ced6bb10c356472ddca48b17728d23c12598d1a0f7bc2f976a",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kimap-26.12.0.tar.xz",
+                    "sha256": "c6f40a0aaf10782e80c724068fca42a7199d265af1c730e5a3d6dc0f47808d15",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -747,8 +747,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/pimcommon-26.08.3.tar.xz",
-                    "sha256": "76c76b6781779d9740eb39c283e71797a8bbf1e1c314e07d50019fcfa106d2ec",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/pimcommon-26.12.0.tar.xz",
+                    "sha256": "6dd750e8d0241a1b8469bb56b7c19be33d744cb746320acaf7a23a8d1b54bf51",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -768,8 +768,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/libgravatar-26.08.3.tar.xz",
-                    "sha256": "264a7e7bbd66067c7613367143ff13705682d6381864c85991634a9f993fddac",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/libgravatar-26.12.0.tar.xz",
+                    "sha256": "6beb1ece3745ae209dc1b178fec91b875443ca7127039d2188965d832fdff204",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -789,8 +789,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/messagelib-26.08.3.tar.xz",
-                    "sha256": "9a9c64ccd5c722cb5b6e605d4804ea2be50f0687377737cba82553bbe7856cf2",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/messagelib-26.12.0.tar.xz",
+                    "sha256": "447169c860762ae96a411fd63b5dae3caad3348aa88e1b778265582cc8d902a1",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -835,8 +835,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/akonadi-calendar-26.08.3.tar.xz",
-                    "sha256": "c4d639b37e0fadf51d2ab97612bbfa1899fdb4810a24c0c9ebd9d5b35ec92d0c",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/akonadi-calendar-26.12.0.tar.xz",
+                    "sha256": "4c717f781ae8356b5cea37085f8b5d7f3f602680b82c728e9dcd50982d3fedc1",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -856,8 +856,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/calendarsupport-26.08.3.tar.xz",
-                    "sha256": "a7d811f14c84a1a736cdfe7dbd9c18a14cd4a44c4a8cfcf72ff84dfbb476706f",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/calendarsupport-26.12.0.tar.xz",
+                    "sha256": "be7b54353f7df5e96da344d88b50f1889c8a75a7fbbeddf9c46ec6a49e5d8dab",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -877,8 +877,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/eventviews-26.08.3.tar.xz",
-                    "sha256": "b318ad59e4f784f62f89a4b0acd29f9bbe0c4ee00afb43b2a5a0d0c070970fa7",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/eventviews-26.12.0.tar.xz",
+                    "sha256": "e5241f6421a0b88b97ebd1dc77c0a0d96e2f452f38bc1ca26a2ac2691c38878e",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -898,8 +898,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/incidenceeditor-26.08.3.tar.xz",
-                    "sha256": "931517a43e6f908baafc67502ed63de6ca33e9e731d5ac497b1019be4893ce93",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/incidenceeditor-26.12.0.tar.xz",
+                    "sha256": "c4ab364638fca8d239943ed446928002e1cbf33a87022b9fc296aa7db39e5ed4",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -919,8 +919,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/mailimporter-26.08.3.tar.xz",
-                    "sha256": "fd9dfee4e15a922f284575a68bdfb2e45613f207bdaeda07907d7562936d7f32",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/mailimporter-26.12.0.tar.xz",
+                    "sha256": "b295504fd8d499ee1117531c6fd9289f7df1c908174245fe082f3dcdfd31bf6d",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -940,8 +940,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/mailcommon-26.08.3.tar.xz",
-                    "sha256": "2f8d76f8318f32065e375c87044cdf007563846c9a24e78db84e6fbb013b3531",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/mailcommon-26.12.0.tar.xz",
+                    "sha256": "4a6240f55d41bbc9c69313aa61085a4bb16c07bbf3ba9e561b62b77a600ee1a9",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -961,8 +961,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kontactinterface-26.08.3.tar.xz",
-                    "sha256": "035f6d8dec6b578d7b0f9ab7f6dbee05163fb39606b37bb1c410157f03eb2fe5",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kontactinterface-26.12.0.tar.xz",
+                    "sha256": "2d716db0bf8156f303506f6e73147e0aeaba459835bbc754a556a1094fd36876",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -982,8 +982,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/libksieve-26.08.3.tar.xz",
-                    "sha256": "c83f0b8b91057d10dd54b81e81b081a5bea860730d47a4233246edd6ad73dfb2",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/libksieve-26.12.0.tar.xz",
+                    "sha256": "79f11d0815e293fe2b3c77ce775053dffc23a102fa87a467e4bbfe54bcfcdf84",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -1003,8 +1003,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kdepim-runtime-26.08.3.tar.xz",
-                    "sha256": "ccd23d657e2c6a4b09f48eb2d6d838592b0ba6dbd2e65f99c35dfa788b2f2c40",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kdepim-runtime-26.12.0.tar.xz",
+                    "sha256": "2354a16864a8110d25aa77a430ced3759040837bb5f0d3309849565774f7b40a",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -1024,8 +1024,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/ktnef-26.08.3.tar.xz",
-                    "sha256": "badb933874840b1fc2566297be4182b00f1ea2ecf0385d800a8537f7cd209fa1",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/ktnef-26.12.0.tar.xz",
+                    "sha256": "c239670dd3ed9c8209553f10782ef1440c6a532b91cd5562d7c0c9fa2d57ff7e",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -1046,8 +1046,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kmail-26.08.3.tar.xz",
-                    "sha256": "b67d3d47ab772a28916a1633302e0901ced65d36638a5806cf0c7134b6570436",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kmail-26.12.0.tar.xz",
+                    "sha256": "7e69ccdafa386724de90a6e2162dea247989f6bbbb3462869ce16a42a86a6a76",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -1067,8 +1067,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/akregator-26.08.3.tar.xz",
-                    "sha256": "44fa1959e3dc8e72cf02d88249c6d4ee1a6ae6305e9921ea19237003c29cbdcd",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/akregator-26.12.0.tar.xz",
+                    "sha256": "7993280bffb61381ca1e2c793be1ec4332d50e76a2f297febe55ec26fb4ae343",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -1088,8 +1088,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/korganizer-26.08.3.tar.xz",
-                    "sha256": "8876d26d6a5528b32ca7aaddfd87a96928fc7b94cf33f1e07accf5f6c72acaa4",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/korganizer-26.12.0.tar.xz",
+                    "sha256": "ccaa3e4f85e5f0722521577d29c0522f933ea8d72c26001ef579a6bacbb3e1a2",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -1110,8 +1110,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kalarm-26.08.3.tar.xz",
-                    "sha256": "c4d8b2314d260c67ecffddee305ad0d752ea9574a03ce1e438fc380d4383a764",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kalarm-26.12.0.tar.xz",
+                    "sha256": "fd03632277bdd3826ae27f9016656f4da11c070ff1eee3cfffd795a6bf536d64",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -1131,8 +1131,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kaddressbook-26.08.3.tar.xz",
-                    "sha256": "c9d00b8ad1b5fff4cd51d82b85e169447f681b1d8f52ec34ec85730cdc84322b",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kaddressbook-26.12.0.tar.xz",
+                    "sha256": "ff1e89d54e602fb36bb59df2b8f6b77771926385ea0710ccac61b1febedd5e52",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -1152,8 +1152,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kontact-26.08.3.tar.xz",
-                    "sha256": "d01314c0cde2a7c75f0178b640c4a32ace0f421a640daae340f5c175406ea4d6",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kontact-26.12.0.tar.xz",
+                    "sha256": "ec9aa6e1d88012dff965c2681c7f37aa1f3a38876ef21445236478d129a6e694",
                     "x-checker-data": {
                         "is-main-source": true,
                         "type": "anitya",
@@ -1181,8 +1181,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/akonadi-import-wizard-26.08.3.tar.xz",
-                    "sha256": "e1b71ef5de5f29b317d129dd1c3e3fa45386726050bf2d46ae03cd52b201a03c",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/akonadi-import-wizard-26.12.0.tar.xz",
+                    "sha256": "dd1cd5d20602967e378f2e5e32f0803a0864a899022a023b331f3f59eb5b739e",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -1208,8 +1208,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kdepim-addons-26.08.3.tar.xz",
-                    "sha256": "42fa0193267cfdb57f1db43e3365fe42c4a90ba1bb0119d85beb1ef0d5152aa1",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kdepim-addons-26.12.0.tar.xz",
+                    "sha256": "a05c4d2242a13051985c6b3492263f51ae0e4dbc2cdded9b37f03767a49ecff0",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -1230,8 +1230,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://download.kde.org/stable/release-service/26.08.3/src/kitinerary-26.08.3.tar.xz",
-                            "sha256": "ec6361f0ade8f657e9e53494e0c58fb99a4711dbf5665b146894abe5692011c2",
+                            "url": "https://download.kde.org/stable/release-service/26.12.0/src/kitinerary-26.12.0.tar.xz",
+                            "sha256": "fa4c716bcb6787105d6c541abbfee21b67260465b673853636e926899e8ab1f6",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 8763,
@@ -1282,8 +1282,8 @@
                             "sources": [
                                 {
                                     "type": "archive",
-                                    "url": "https://poppler.freedesktop.org/poppler-26.10.0.tar.xz",
-                                    "sha256": "6792cb7c69205007ad87d2e936cecc5b3a31fac29ab54ffc3175fdb6b2a6ce35",
+                                    "url": "https://poppler.freedesktop.org/poppler-26.12.0.tar.xz",
+                                    "sha256": "1c15f3b4ce790e30bc3c4d32d98efb068a4d48701820ea377d257ced083be024",
                                     "x-checker-data": {
                                         "type": "anitya",
                                         "project-id": 3686,
@@ -1303,8 +1303,8 @@
                             "sources": [
                                 {
                                     "type": "archive",
-                                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kpkpass-26.08.3.tar.xz",
-                                    "sha256": "8dc57d083b02d5f1777547ffee25b55c46b866969e5c11eddb2e82b1e0f151dc",
+                                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kpkpass-26.12.0.tar.xz",
+                                    "sha256": "247785d7bb76b9155c926ed09c250d9e5fc2633e9508a5219384c719d481d1e8",
                                     "x-checker-data": {
                                         "type": "anitya",
                                         "project-id": 8763,
@@ -1337,8 +1337,8 @@
                             "sources": [
                                 {
                                     "type": "archive",
-                                    "url": "https://github.com/zxing-cpp/zxing-cpp/archive/v3.1.1.tar.gz",
-                                    "sha256": "7286b1e6ade66fe82b7c8208b4595deeb55d6486b410834fdc65702f46650542",
+                                    "url": "https://github.com/zxing-cpp/zxing-cpp/archive/v3.2.2.tar.gz",
+                                    "sha256": "0eedf11b78ec465538c5b168b27fcfcdf702cf6b554e054c8127ceeb7f97f503",
                                     "x-checker-data": {
                                         "type": "anitya",
                                         "project-id": 101246,
@@ -1361,8 +1361,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/grantlee-editor-26.08.3.tar.xz",
-                    "sha256": "f673977c5401cfddee9590036b64254c49e964bbf1136ad4dd85e752b827bac3",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/grantlee-editor-26.12.0.tar.xz",
+                    "sha256": "6848f54035e213151b485e45630721a95a31b77761372a0baddc08af7e8a4b1e",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -1382,8 +1382,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kmail-account-wizard-26.08.3.tar.xz",
-                    "sha256": "dd4427f5ae2a113dac138bcd2ff06a1d73e70ca57ea0f2e723de50e55641d05d",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kmail-account-wizard-26.12.0.tar.xz",
+                    "sha256": "92cbe6fc233d672ff2b12873f0f9c3bdb5b022dd254a30c7570cf5e42206bc9e",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -1403,8 +1403,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/pim-data-exporter-26.08.3.tar.xz",
-                    "sha256": "be99b901df35031d0ff6b078aa681cbb475eab1df482a5744b27ba71a18485ba",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/pim-data-exporter-26.12.0.tar.xz",
+                    "sha256": "b15a03c14cce3ea766004ed13da1b1c515f59cc1b36230af9cfa105057c164c9",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -1424,8 +1424,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/pim-sieve-editor-26.08.3.tar.xz",
-                    "sha256": "aa2c7b84da770799804e2dc80863af2017d92ff243cbccc0704c66bacd5810d8",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/pim-sieve-editor-26.12.0.tar.xz",
+                    "sha256": "d41562977e1786b16b74aa5820ad5a46376e0b09d4bb574c347704a2ea14f721",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -1445,8 +1445,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/mbox-importer-26.08.3.tar.xz",
-                    "sha256": "aed22826507e07d983afd526a910a19c5b51024a808f11dfbdccf082b69368de",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/mbox-importer-26.12.0.tar.xz",
+                    "sha256": "342edfc403d131e8698317332de575b4c2827358ef4974100df987e0de63f450",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -1466,8 +1466,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/akonadiconsole-26.08.3.tar.xz",
-                    "sha256": "94331e802ebb4dca2583544e17fe506ca8674b74861db5b4b2d718900ea8fc40",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/akonadiconsole-26.12.0.tar.xz",
+                    "sha256": "5de0fa36f7565b98f93f6c49f44f1e5425031f72860b39dbfa8b28061fe0bf50",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
