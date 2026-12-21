@@ -541,13 +541,7 @@
                 {
                     "type": "archive",
                     "url": "https://download.kde.org/stable/release-service/26.08.3/src/kcalutils-26.08.3.tar.xz",
-                    "sha256": "aa1f880da7c0ebdc24708ca94d5930348a709c6241f0ed2b31e2dab7b73e823d",
-                    "x-checker-data": {
-                        "type": "anitya",
-                        "project-id": 8763,
-                        "stable-only": true,
-                        "url-template": "https://download.kde.org/stable/release-service/$version/src/kcalutils-$version.tar.xz"
-                    }
+                    "sha256": "aa1f880da7c0ebdc24708ca94d5930348a709c6241f0ed2b31e2dab7b73e823d"
                 }
             ]
         },
